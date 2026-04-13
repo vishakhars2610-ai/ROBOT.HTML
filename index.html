@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>3D Robot Chat</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- 🤖 Robot Section -->
+    <div class="robot">
+      <div class="head"></div>
+      <div class="eye left"></div>
+      <div class="eye right"></div>
+      <div class="mouth"></div>
+    </div>
+
+    <!-- 💬 Chat Section -->
+    <div class="chat-box">
+      <div id="chat"></div>
+
+      <input type="text" id="input" placeholder="Ask something...">
+      <button onclick="sendMessage()">Send</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
